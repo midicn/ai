@@ -21,10 +21,10 @@ This curated discovery index grants no model-training or third-party material ri
 - [数据驻留与隐私 · AI 做音乐](https://ai.midicn.com/ai-data-residency/): 上传之前先分清：素材去哪、留多久、会不会进入训练。
 - [影视配乐 · AI 做音乐](https://ai.midicn.com/ai-for-film-scoring/): AI 能出 temp 和短 cue，长片的结构与主题仍要人来写
 - [游戏音频 · AI 做音乐](https://ai.midicn.com/ai-for-game-audio/): 游戏要的是可循环可触发的资产，不是一首完整的曲子
-- [模型横向对照 · AI 做音乐](https://ai.midicn.com/ai-model-matrix/): 按输入、输出、可控性、授权四轴比较，先排除不合格再谈音质。
-- [工具地图 · AI 做音乐](https://ai.midicn.com/ai-music-tool-map/): AI 做音乐不是一个大工具，而是一串各管一段的小工具。
-- [退出与迁移 · AI 做音乐](https://ai.midicn.com/ai-vendor-exit/): 能不能走，取决于手里有没有可重建的素材、提示与记录。
-- [接口与应用 · AI 做音乐](https://ai.midicn.com/api-vs-app/): 应用给现成流程，接口给自动化，选哪个取决于你要重复做多少次。
+- [模型横向对照 · AI 做音乐](https://ai.midicn.com/ai-model-matrix/): 用十轴矩阵比较候选，先过六项硬门，再按项目需求评分。
+- [工具地图 · AI 做音乐](https://ai.midicn.com/ai-music-tool-map/): 沿八阶段制作链定位工具，按输入输出与控制需求选型。
+- [退出与迁移 · AI 做音乐](https://ai.midicn.com/ai-vendor-exit/): 能不能走，取决于手里有没有可重建的素材、提示与记录
+- [接口与应用 · AI 做音乐](https://ai.midicn.com/api-vs-app/): 从一次创作到批量生产，按工作量、数据边界与维护能力选择入口。
 - [归档格式 · AI 做音乐](https://ai.midicn.com/archive-formats/): 归档选格式看的是十年后还能不能打开
 - [存档 · AI 做音乐](https://ai.midicn.com/archiving-ai-work/): 存档要保证三年后还能重剪、授权与举证
 - [编曲控制 · AI 做音乐](https://ai.midicn.com/arrangement-control/): 密度靠分配音区与角色，不靠一层层往上加
