@@ -41,6 +41,9 @@ Disallow: /en/learn/song-demo/
 Disallow: /en/model-demucs/
 Disallow: /en/model-riffusion/
 Disallow: /en/mono-check-ai/
+Disallow: /en/project-client-revision-system/
+Disallow: /en/project-first-verified-track/
+Disallow: /en/project-portfolio-maintenance/
 Disallow: /en/quality-checklists/
 Disallow: /en/reference-matching/
 Disallow: /en/sample-realism/
@@ -96,6 +99,9 @@ Disallow: /en/learn/song-demo/
 Disallow: /en/model-demucs/
 Disallow: /en/model-riffusion/
 Disallow: /en/mono-check-ai/
+Disallow: /en/project-client-revision-system/
+Disallow: /en/project-first-verified-track/
+Disallow: /en/project-portfolio-maintenance/
 Disallow: /en/quality-checklists/
 Disallow: /en/reference-matching/
 Disallow: /en/sample-realism/
