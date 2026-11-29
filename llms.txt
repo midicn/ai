@@ -22,13 +22,13 @@ This curated discovery index grants no model-training or third-party material ri
 - [影视配乐 · AI 做音乐](https://ai.midicn.com/ai-for-film-scoring/): AI 能出 temp 和短 cue，长片的结构与主题仍要人来写
 - [游戏音频 · AI 做音乐](https://ai.midicn.com/ai-for-game-audio/): 游戏要的是可循环可触发的资产，不是一首完整的曲子
 - [模型横向对照 · AI 做音乐](https://ai.midicn.com/ai-model-matrix/): 用十轴矩阵比较候选，先过六项硬门，再按项目需求评分。
+- [AI 音乐能力边界 · AI 做音乐](https://ai.midicn.com/ai-music-capability-boundary/): 先判断任务是否需要精确控制与权利证据，再决定用不用 AI。
+- [AI 音乐术语地图 · AI 做音乐](https://ai.midicn.com/ai-music-literacy-map/): 按需求到交付的流程给术语分组，避免把产品名、模型名与能力混为一谈。
 - [工具地图 · AI 做音乐](https://ai.midicn.com/ai-music-tool-map/): 沿八阶段制作链定位工具，按输入输出与控制需求选型。
 - [退出与迁移 · AI 做音乐](https://ai.midicn.com/ai-vendor-exit/): 能不能走，取决于手里有没有可重建的素材、提示与记录
+- [API 任务单 · AI 做音乐](https://ai.midicn.com/api-task-schema/): 把一次生成写成可追踪任务：输入、鉴权、队列、重试、缓存、输出与权利。
 - [接口与应用 · AI 做音乐](https://ai.midicn.com/api-vs-app/): 从一次创作到批量生产，按工作量、数据边界与维护能力选择入口。
 - [归档格式 · AI 做音乐](https://ai.midicn.com/archive-formats/): 归档选格式看的是十年后还能不能打开
-- [存档 · AI 做音乐](https://ai.midicn.com/archiving-ai-work/): 存档要保证三年后还能重剪、授权与举证
-- [编曲控制 · AI 做音乐](https://ai.midicn.com/arrangement-control/): 密度靠分配音区与角色，不靠一层层往上加
-- [署名与披露 · AI 做音乐](https://ai.midicn.com/attribution-and-disclosure/): 署名说谁做了什么，披露说怎么做的，两句都要短而具体
 
 ## English
 

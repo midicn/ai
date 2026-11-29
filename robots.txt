@@ -32,6 +32,8 @@ Disallow: /en/choose-for-film-cue/
 Disallow: /en/delivery-qc/
 Disallow: /en/dynamic-range-decisions/
 Disallow: /en/file-formats-and-stems/
+Disallow: /en/foley-vs-synth-layering/
+Disallow: /en/human-in-the-loop-decisions/
 Disallow: /en/learn/commercial-rights/
 Disallow: /en/learn/film-video/
 Disallow: /en/learn/producer-daw/
@@ -53,6 +55,7 @@ Disallow: /en/tool-ai-voice-in-daw/
 Disallow: /en/tool-churn-and-lock-in/
 Disallow: /en/tool-daw-ai-features/
 Disallow: /en/trailer-music-ai/
+Disallow: /en/transient-tail-acceptance/
 Disallow: /en/vocal-doubling-and-harmony/
 Disallow: /en/vocal-pronunciation-checksheet/
 Disallow: /en/when-not-to-use-ai/
@@ -84,6 +87,8 @@ Disallow: /en/choose-for-film-cue/
 Disallow: /en/delivery-qc/
 Disallow: /en/dynamic-range-decisions/
 Disallow: /en/file-formats-and-stems/
+Disallow: /en/foley-vs-synth-layering/
+Disallow: /en/human-in-the-loop-decisions/
 Disallow: /en/learn/commercial-rights/
 Disallow: /en/learn/film-video/
 Disallow: /en/learn/producer-daw/
@@ -105,6 +110,7 @@ Disallow: /en/tool-ai-voice-in-daw/
 Disallow: /en/tool-churn-and-lock-in/
 Disallow: /en/tool-daw-ai-features/
 Disallow: /en/trailer-music-ai/
+Disallow: /en/transient-tail-acceptance/
 Disallow: /en/vocal-doubling-and-harmony/
 Disallow: /en/vocal-pronunciation-checksheet/
 Disallow: /en/when-not-to-use-ai/
