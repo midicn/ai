@@ -29,6 +29,7 @@ Disallow: /en/arrangement-control/
 Disallow: /en/balance-and-masking-ai/
 Disallow: /en/blind-listening-tests/
 Disallow: /en/choose-for-film-cue/
+Disallow: /en/concept-when-not-to-use/
 Disallow: /en/delivery-qc/
 Disallow: /en/dynamic-range-decisions/
 Disallow: /en/file-formats-and-stems/
@@ -36,6 +37,7 @@ Disallow: /en/foley-vs-synth-layering/
 Disallow: /en/human-in-the-loop-decisions/
 Disallow: /en/learn/commercial-rights/
 Disallow: /en/learn/film-video/
+Disallow: /en/learn/foundations/
 Disallow: /en/learn/producer-daw/
 Disallow: /en/learn/song-demo/
 Disallow: /en/model-demucs/
@@ -43,8 +45,10 @@ Disallow: /en/model-riffusion/
 Disallow: /en/mono-check-ai/
 Disallow: /en/project-client-revision-system/
 Disallow: /en/project-first-verified-track/
+Disallow: /en/project-midi-arrangement/
 Disallow: /en/project-portfolio-maintenance/
 Disallow: /en/quality-checklists/
+Disallow: /en/reference-film-formats/
 Disallow: /en/reference-matching/
 Disallow: /en/sample-realism/
 Disallow: /en/stem-acceptance-sheet/
@@ -87,6 +91,7 @@ Disallow: /en/arrangement-control/
 Disallow: /en/balance-and-masking-ai/
 Disallow: /en/blind-listening-tests/
 Disallow: /en/choose-for-film-cue/
+Disallow: /en/concept-when-not-to-use/
 Disallow: /en/delivery-qc/
 Disallow: /en/dynamic-range-decisions/
 Disallow: /en/file-formats-and-stems/
@@ -94,6 +99,7 @@ Disallow: /en/foley-vs-synth-layering/
 Disallow: /en/human-in-the-loop-decisions/
 Disallow: /en/learn/commercial-rights/
 Disallow: /en/learn/film-video/
+Disallow: /en/learn/foundations/
 Disallow: /en/learn/producer-daw/
 Disallow: /en/learn/song-demo/
 Disallow: /en/model-demucs/
@@ -101,8 +107,10 @@ Disallow: /en/model-riffusion/
 Disallow: /en/mono-check-ai/
 Disallow: /en/project-client-revision-system/
 Disallow: /en/project-first-verified-track/
+Disallow: /en/project-midi-arrangement/
 Disallow: /en/project-portfolio-maintenance/
 Disallow: /en/quality-checklists/
+Disallow: /en/reference-film-formats/
 Disallow: /en/reference-matching/
 Disallow: /en/sample-realism/
 Disallow: /en/stem-acceptance-sheet/
