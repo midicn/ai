@@ -38,8 +38,10 @@ Disallow: /en/human-in-the-loop-decisions/
 Disallow: /en/learn/commercial-rights/
 Disallow: /en/learn/film-video/
 Disallow: /en/learn/foundations/
+Disallow: /en/learn/midi-arrangement/
 Disallow: /en/learn/producer-daw/
 Disallow: /en/learn/song-demo/
+Disallow: /en/learn/vocal-producer/
 Disallow: /en/model-demucs/
 Disallow: /en/model-riffusion/
 Disallow: /en/mono-check-ai/
@@ -100,8 +102,10 @@ Disallow: /en/human-in-the-loop-decisions/
 Disallow: /en/learn/commercial-rights/
 Disallow: /en/learn/film-video/
 Disallow: /en/learn/foundations/
+Disallow: /en/learn/midi-arrangement/
 Disallow: /en/learn/producer-daw/
 Disallow: /en/learn/song-demo/
+Disallow: /en/learn/vocal-producer/
 Disallow: /en/model-demucs/
 Disallow: /en/model-riffusion/
 Disallow: /en/mono-check-ai/
