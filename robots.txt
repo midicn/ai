@@ -75,7 +75,6 @@ Disallow: /en/work-game-loop/
 Disallow: /en/work-podcast-intro/
 Disallow: /en/work-remix/
 Disallow: /en/work-sample-flip/
-Disallow: /en/
 Disallow: /404.html
 
 User-agent: Claude-SearchBot
@@ -139,7 +138,6 @@ Disallow: /en/work-game-loop/
 Disallow: /en/work-podcast-intro/
 Disallow: /en/work-remix/
 Disallow: /en/work-sample-flip/
-Disallow: /en/
 Disallow: /404.html
 
 Sitemap: https://ai.midicn.com/sitemap.xml
