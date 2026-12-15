@@ -30,6 +30,7 @@ Disallow: /en/balance-and-masking-ai/
 Disallow: /en/blind-listening-tests/
 Disallow: /en/choose-for-film-cue/
 Disallow: /en/concept-when-not-to-use/
+Disallow: /en/course-l16-capstone/
 Disallow: /en/delivery-qc/
 Disallow: /en/dynamic-range-decisions/
 Disallow: /en/file-formats-and-stems/
@@ -93,6 +94,7 @@ Disallow: /en/balance-and-masking-ai/
 Disallow: /en/blind-listening-tests/
 Disallow: /en/choose-for-film-cue/
 Disallow: /en/concept-when-not-to-use/
+Disallow: /en/course-l16-capstone/
 Disallow: /en/delivery-qc/
 Disallow: /en/dynamic-range-decisions/
 Disallow: /en/file-formats-and-stems/
