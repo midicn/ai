@@ -58,8 +58,10 @@ Disallow: /en/stem-acceptance-sheet/
 Disallow: /en/stem-naming/
 Disallow: /structure-control/
 Disallow: /en/structure-control/
+Disallow: /en/tool-ai-mastering/
 Disallow: /en/tool-ai-mobile/
 Disallow: /en/tool-ai-plugins/
+Disallow: /en/tool-ai-sample-gen/
 Disallow: /en/tool-ai-stems-in-daw/
 Disallow: /en/tool-ai-voice-in-daw/
 Disallow: /en/tool-churn-and-lock-in/
@@ -122,8 +124,10 @@ Disallow: /en/stem-acceptance-sheet/
 Disallow: /en/stem-naming/
 Disallow: /structure-control/
 Disallow: /en/structure-control/
+Disallow: /en/tool-ai-mastering/
 Disallow: /en/tool-ai-mobile/
 Disallow: /en/tool-ai-plugins/
+Disallow: /en/tool-ai-sample-gen/
 Disallow: /en/tool-ai-stems-in-daw/
 Disallow: /en/tool-ai-voice-in-daw/
 Disallow: /en/tool-churn-and-lock-in/
