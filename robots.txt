@@ -36,6 +36,9 @@ Disallow: /en/dynamic-range-decisions/
 Disallow: /en/file-formats-and-stems/
 Disallow: /en/foley-vs-synth-layering/
 Disallow: /en/human-in-the-loop-decisions/
+Disallow: /en/lab-l08-daw-midi-arrangement/
+Disallow: /en/lab-l14-commercial-delivery/
+Disallow: /en/lab-l15-capstone/
 Disallow: /en/learn/commercial-rights/
 Disallow: /en/learn/film-video/
 Disallow: /en/learn/foundations/
@@ -102,6 +105,9 @@ Disallow: /en/dynamic-range-decisions/
 Disallow: /en/file-formats-and-stems/
 Disallow: /en/foley-vs-synth-layering/
 Disallow: /en/human-in-the-loop-decisions/
+Disallow: /en/lab-l08-daw-midi-arrangement/
+Disallow: /en/lab-l14-commercial-delivery/
+Disallow: /en/lab-l15-capstone/
 Disallow: /en/learn/commercial-rights/
 Disallow: /en/learn/film-video/
 Disallow: /en/learn/foundations/

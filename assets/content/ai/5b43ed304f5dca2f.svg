@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">精度与量化的四档取舍</title>
+  <desc id="desc">FP32、FP16/BF16、8-bit 与 4-bit 的权重占用、速度与音质风险对比。理论权重占用，不含激活和解码器，实际以模型官方支持与实测为准。</desc>
+  <rect width="1200" height="720" fill="#faf6f1"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#cb7993"/>
+  <text x="60" y="78" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="34" font-weight="700" fill="#2b2320">精度与量化的四档取舍</text>
+  <text x="60" y="112" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6b5a54">先看显存与速度，再用同题听感决定是否接受音质代价</text>
+  <text x="1140" y="78" text-anchor="end" font-family="Arial, sans-serif" font-size="16" fill="#9d4560" letter-spacing="1">AI MUSIC LAB · L02</text>
+
+  <!-- Card 1 FP32 -->
+  <g>
+    <rect x="56" y="160" width="252" height="380" rx="20" fill="#ffffff" stroke="#eadfd8" stroke-width="2"/>
+    <rect x="56" y="160" width="252" height="8" rx="4" fill="#b9a49b"/>
+    <text x="82" y="208" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#2b2320">FP32</text>
+    <text x="82" y="238" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#6b5a54">权重占用 2×</text>
+    <rect x="82" y="280" width="200" height="18" rx="9" fill="#f1e8e2"/>
+    <rect x="82" y="280" width="180" height="18" rx="9" fill="#b9a49b"/>
+    <text x="82" y="338" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6b5a54">速度</text>
+    <circle cx="156" cy="333" r="9" fill="#d9cbc3"/><circle cx="184" cy="333" r="9" fill="#e9dfd9"/>
+    <text x="82" y="384" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6b5a54">音质风险</text>
+    <circle cx="208" cy="379" r="9" fill="#9d4560"/><circle cx="236" cy="379" r="9" fill="#e9dfd9"/><circle cx="264" cy="379" r="9" fill="#e9dfd9"/><circle cx="292" cy="379" r="9" fill="#e9dfd9"/>
+    <line x1="82" y1="420" x2="282" y2="420" stroke="#eadfd8" stroke-width="1.5"/>
+    <text x="82" y="456" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#3b302c">适合：训练、调试、</text>
+    <text x="82" y="482" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#3b302c">数值敏感的小模型</text>
+  </g>
+
+  <!-- Card 2 FP16/BF16 -->
+  <g>
+    <rect x="324" y="160" width="252" height="380" rx="20" fill="#ffffff" stroke="#cb7993" stroke-width="3"/>
+    <rect x="324" y="160" width="252" height="8" rx="4" fill="#cb7993"/>
+    <text x="350" y="208" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#2b2320">FP16 / BF16</text>
+    <text x="350" y="238" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#6b5a54">权重占用 1× 基准</text>
+    <rect x="350" y="280" width="200" height="18" rx="9" fill="#f1e8e2"/>
+    <rect x="350" y="280" width="150" height="18" rx="9" fill="#cb7993"/>
+    <text x="350" y="338" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6b5a54">速度</text>
+    <circle cx="424" cy="333" r="9" fill="#cb7993"/><circle cx="452" cy="333" r="9" fill="#cb7993"/><circle cx="480" cy="333" r="9" fill="#e9dfd9"/>
+    <text x="350" y="384" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6b5a54">音质风险</text>
+    <circle cx="476" cy="379" r="9" fill="#cb7993"/><circle cx="504" cy="379" r="9" fill="#e9dfd9"/><circle cx="532" cy="379" r="9" fill="#e9dfd9"/><circle cx="560" cy="379" r="9" fill="#e9dfd9"/>
+    <line x1="350" y1="420" x2="550" y2="420" stroke="#eadfd8" stroke-width="1.5"/>
+    <text x="350" y="456" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#3b302c">适合：多数模型的</text>
+    <text x="350" y="482" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#3b302c">默认推理基线</text>
+  </g>
+
+  <!-- Card 3 8-bit -->
+  <g>
+    <rect x="592" y="160" width="252" height="380" rx="20" fill="#ffffff" stroke="#eadfd8" stroke-width="2"/>
+    <rect x="592" y="160" width="252" height="8" rx="4" fill="#d89a63"/>
+    <text x="618" y="208" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#2b2320">8-bit</text>
+    <text x="618" y="238" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#6b5a54">权重占用约 1/2</text>
+    <rect x="618" y="280" width="200" height="18" rx="9" fill="#f1e8e2"/>
+    <rect x="618" y="280" width="90" height="18" rx="9" fill="#d89a63"/>
+    <text x="618" y="338" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6b5a54">速度</text>
+    <circle cx="708" cy="333" r="9" fill="#d89a63"/><circle cx="736" cy="333" r="9" fill="#d89a63"/><circle cx="764" cy="333" r="9" fill="#d89a63"/>
+    <text x="618" y="384" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6b5a54">音质风险</text>
+    <circle cx="744" cy="379" r="9" fill="#d89a63"/><circle cx="772" cy="379" r="9" fill="#d89a63"/><circle cx="800" cy="379" r="9" fill="#e9dfd9"/><circle cx="828" cy="379" r="9" fill="#e9dfd9"/>
+    <line x1="618" y1="420" x2="818" y2="420" stroke="#eadfd8" stroke-width="1.5"/>
+    <text x="618" y="456" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#3b302c">适合：显存吃紧、</text>
+    <text x="618" y="482" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#3b302c">模型官方支持低精度</text>
+  </g>
+
+  <!-- Card 4 4-bit -->
+  <g>
+    <rect x="860" y="160" width="284" height="380" rx="20" fill="#ffffff" stroke="#eadfd8" stroke-width="2"/>
+    <rect x="860" y="160" width="284" height="8" rx="4" fill="#8b6f9e"/>
+    <text x="886" y="208" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#2b2320">4-bit</text>
+    <text x="886" y="238" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#6b5a54">权重占用约 1/4</text>
+    <rect x="886" y="280" width="200" height="18" rx="9" fill="#f1e8e2"/>
+    <rect x="886" y="280" width="52" height="18" rx="9" fill="#8b6f9e"/>
+    <text x="886" y="338" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6b5a54">速度</text>
+    <circle cx="1044" cy="333" r="9" fill="#8b6f9e"/><circle cx="1072" cy="333" r="9" fill="#8b6f9e"/><circle cx="1100" cy="333" r="9" fill="#e9dfd9"/>
+    <text x="886" y="384" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6b5a54">音质风险</text>
+    <circle cx="1012" cy="379" r="9" fill="#8b6f9e"/><circle cx="1040" cy="379" r="9" fill="#8b6f9e"/><circle cx="1068" cy="379" r="9" fill="#8b6f9e"/><circle cx="1096" cy="379" r="9" fill="#e9dfd9"/>
+    <line x1="886" y1="420" x2="1118" y2="420" stroke="#eadfd8" stroke-width="1.5"/>
+    <text x="886" y="456" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#3b302c">适合：小显存跑大模型，</text>
+    <text x="886" y="482" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#3b302c">先测高频、立体声与瞬态</text>
+  </g>
+
+  <rect x="56" y="576" width="1088" height="92" rx="18" fill="#f3e7e4"/>
+  <text x="84" y="612" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#3b302c">读图：条形为理论权重占用（不含激活、注意力缓存与音频解码器）；圆点为相对示意，实心越少风险越低，不是实测分数。</text>
+  <text x="84" y="644" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#8a4c5e" font-weight="600">任何量化都先跑官方支持路径，并用第 2 课同一测试包记录峰值显存、耗时与听感，再决定是否采用。</text>
+</svg>

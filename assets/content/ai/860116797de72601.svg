@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 音乐项目的六层授权地图</title>
+  <desc id="desc">自上而下六层：代码、模型权重、训练数据、平台服务、输入素材、输出结果；每一层给出来源、要问的问题与结论标记。</desc>
+  <rect width="1200" height="720" fill="#faf6f1"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#cb7993"/>
+  <text x="60" y="74" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="34" font-weight="700" fill="#2b2320">AI 音乐项目的六层授权地图</text>
+  <text x="60" y="106" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6b5a54">任何一层没核对，商业交付都可能在中途断掉；逐层找来源、版本、查阅日期与结论</text>
+  <text x="1140" y="74" text-anchor="end" font-family="Arial, sans-serif" font-size="16" fill="#9d4560" letter-spacing="1">AI MUSIC LAB · L13</text>
+
+  <!-- layer rows -->
+  <g>
+    <rect x="56" y="142" width="458" height="72" rx="14" fill="#d8899f"/>
+    <text x="80" y="185" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">01</text>
+    <text x="126" y="186" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">代码</text>
+    <text x="540" y="170" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#2b2320">仓库 LICENSE：MIT / Apache / GPL？</text>
+    <text x="540" y="196" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#6b5a54">只说明软件怎么用、改、分发，不代表权重也能商用。</text>
+  </g>
+  <g>
+    <rect x="56" y="224" width="458" height="72" rx="14" fill="#c96f88"/>
+    <text x="80" y="267" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">02</text>
+    <text x="126" y="268" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">模型权重</text>
+    <text x="540" y="252" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#2b2320">权重许可：商业？衍生？再分发？</text>
+    <text x="540" y="278" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#6b5a54">逐 checkpoint 核对：MIT / Apache / CC BY-NC / 自定义社区许可。</text>
+  </g>
+  <g>
+    <rect x="56" y="306" width="458" height="72" rx="14" fill="#b56a66"/>
+    <text x="80" y="349" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">03</text>
+    <text x="126" y="350" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">训练数据</text>
+    <text x="540" y="334" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#2b2320">数据来源披露了什么？有哪些未知？</text>
+    <text x="540" y="360" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#6b5a54">没有披露不等于没有风险；输出相似性要另做检查。</text>
+  </g>
+  <g>
+    <rect x="56" y="388" width="458" height="72" rx="14" fill="#d89a63"/>
+    <text x="80" y="431" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">04</text>
+    <text x="126" y="432" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">平台服务</text>
+    <text x="540" y="416" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#2b2320">实际套餐允许商用、下载、交付客户吗？</text>
+    <text x="540" y="442" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#6b5a54">记录条款链接、查阅日期与账号层级；旧截图不是永久授权。</text>
+  </g>
+  <g>
+    <rect x="56" y="470" width="458" height="72" rx="14" fill="#7a9d92"/>
+    <text x="80" y="513" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">05</text>
+    <text x="126" y="514" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">输入素材</text>
+    <text x="540" y="498" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#2b2320">歌词、参考、采样、真人声音都有授权吗？</text>
+    <text x="540" y="524" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#6b5a54">上传即可能被处理或留存；真人声音要有可证明的同意。</text>
+  </g>
+  <g>
+    <rect x="56" y="552" width="458" height="72" rx="14" fill="#8b6f9e"/>
+    <text x="80" y="595" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">06</text>
+    <text x="126" y="596" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">输出结果</text>
+    <text x="540" y="580" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#2b2320">能商用 ≠ 有版权 ≠ 可独占 ≠ 不侵权</text>
+    <text x="540" y="606" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#6b5a54">把合同许可、版权保护与第三方相似性分开回答，必要时咨询专业人士。</text>
+  </g>
+
+  <!-- bottom register strip -->
+  <rect x="56" y="646" width="1088" height="46" rx="12" fill="#f3e7e4"/>
+  <text x="80" y="675" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#3b302c">登记表字段：层 · 名称与版本 · 来源 URL · 许可 · 查阅日期 · 商业结论（绿/黄/红） · 条件 · 待确认问题</text>
+  <circle cx="1088" cy="669" r="9" fill="#6f9c7c"/>
+  <circle cx="1064" cy="669" r="9" fill="#e0b25a"/>
+  <circle cx="1040" cy="669" r="9" fill="#c95b5b"/>
+</svg>
