@@ -14,7 +14,7 @@ This curated discovery index grants no model-training or third-party material ri
 ## 内容入口
 
 - [AI 做音乐 · midicn](https://ai.midicn.com/): 查 AI 音乐工具的用途、流程、能力边界与使用条件。
-- [关于 AI 做音乐 · AI 做音乐](https://ai.midicn.com/about/): AI 做音乐这一站讲什么、不讲什么，以及怎么读。
+- [关于 AI 做音乐 · AI 做音乐](https://ai.midicn.com/about/): 本站内容范围、使用提醒与权利说明。
 - [口音与语言 · AI 做音乐](https://ai.midicn.com/accent-and-language/): 合成人声先过语种关，口音是重音与音素的位移，不是音色开关
 - [自适应音乐 · AI 做音乐](https://ai.midicn.com/adaptive-music-with-ai/): 分层与重排的前提是共享速度、调性和小节边界
 - [调用成本与配额 · AI 做音乐](https://ai.midicn.com/ai-api-cost-map/): 计费单位决定成本结构；先算一次任务真正跑几遍，再谈单价。
