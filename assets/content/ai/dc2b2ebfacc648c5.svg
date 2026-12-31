@@ -37,7 +37,7 @@
   <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" fill="#4b3942">
     <text x="72" y="366" font-size="15" font-weight="700">已上线：batch-01 + 工作台 2.0</text>
     <text x="72" y="394" font-size="15">10 主题 · 36 曲 · 10 支 MV</text>
-    <text x="72" y="422" font-size="15">26 首 open · 10 首 pending</text>
+    <text x="72" y="422" font-size="15">25 首 open · 11 首 pending</text>
     <text x="72" y="456" font-size="14" fill="#755d68">七维标签：用途 / 风格 / 地域 / 形态</text>
     <text x="72" y="480" font-size="14" fill="#755d68">情绪 / 画面场景 / 规格</text>
     <text x="72" y="512" font-size="13" fill="#8a717d">按批次滚动生产，管线与素材同步完成</text>
@@ -82,8 +82,8 @@
   <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif">
     <rect x="874" y="204" width="252" height="92" rx="12" fill="#f2f9f8"/>
     <text x="892" y="231" font-size="17" font-weight="700" fill="#285e56">免费素材库</text>
-    <text x="892" y="255" font-size="13" fill="#4b5d5a">open 曲目可下载（26 首）</text>
-    <text x="892" y="276" font-size="13" fill="#4b5d5a">pending 仅试听（10 首）；MV 9 支 open</text>
+    <text x="892" y="255" font-size="13" fill="#4b5d5a">open 曲目可下载（25 首）</text>
+    <text x="892" y="276" font-size="13" fill="#4b5d5a">pending 11 首（10 试听 + 1 撤下）；MV 9 支 open</text>
 
     <rect x="874" y="312" width="252" height="92" rx="12" fill="#fff7f9"/>
     <text x="892" y="339" font-size="17" font-weight="700" fill="#7a364d">AI 做音乐 · 学院内容</text>
