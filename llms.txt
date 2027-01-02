@@ -18,6 +18,7 @@ This curated discovery index grants no model-training or third-party material ri
 - [口音与语言 · AI 做音乐](https://ai.midicn.com/accent-and-language/): 合成人声先过语种关，口音是重音与音素的位移，不是音色开关
 - [自适应音乐 · AI 做音乐](https://ai.midicn.com/adaptive-music-with-ai/): 分层与重排的前提是共享速度、调性和小节边界
 - [调用成本与配额 · AI 做音乐](https://ai.midicn.com/ai-api-cost-map/): 计费单位决定成本结构；先算一次任务真正跑几遍，再谈单价。
+- [生成和声与实唱融合 · AI 做音乐](https://ai.midicn.com/ai-backing-vocals/): 生成和声轨要与主唱同调、同气口、同咬字，不能只给和弦铺底。
 - [数据驻留与隐私 · AI 做音乐](https://ai.midicn.com/ai-data-residency/): 上传之前先分清：素材去哪、留多久、会不会进入训练。
 - [影视配乐 · AI 做音乐](https://ai.midicn.com/ai-for-film-scoring/): AI 能出 temp 和短 cue，长片的结构与主题仍要人来写
 - [游戏音频 · AI 做音乐](https://ai.midicn.com/ai-for-game-audio/): 游戏要的是可循环可触发的资产，不是一首完整的曲子
@@ -26,9 +27,8 @@ This curated discovery index grants no model-training or third-party material ri
 - [AI 音乐术语地图 · AI 做音乐](https://ai.midicn.com/ai-music-literacy-map/): 按需求到交付的流程给术语分组，避免把产品名、模型名与能力混为一谈。
 - [工具地图 · AI 做音乐](https://ai.midicn.com/ai-music-tool-map/): 沿八阶段制作链定位工具，按输入输出与控制需求选型。
 - [退出与迁移 · AI 做音乐](https://ai.midicn.com/ai-vendor-exit/): 能不能走，取决于手里有没有可重建的素材、提示与记录
+- [API 密钥管理 · AI 做音乐](https://ai.midicn.com/api-key-secret-hygiene/): 把模型 API 密钥写进前端代码、截图或共享文档会带来盗刷风险；
 - [API 任务单 · AI 做音乐](https://ai.midicn.com/api-task-schema/): 把一次生成写成可追踪任务：输入、鉴权、队列、重试、缓存、输出与权利。
-- [接口与应用 · AI 做音乐](https://ai.midicn.com/api-vs-app/): 从一次创作到批量生产，按工作量、数据边界与维护能力选择入口。
-- [归档格式 · AI 做音乐](https://ai.midicn.com/archive-formats/): 归档选格式看的是十年后还能不能打开
 
 ## English
 

@@ -62,9 +62,7 @@ Disallow: /en/project-client-revision-system/
 Disallow: /en/project-first-verified-track/
 Disallow: /en/project-midi-arrangement/
 Disallow: /en/project-portfolio-maintenance/
-Disallow: /en/quality-checklists/
 Disallow: /en/reference-film-formats/
-Disallow: /en/reference-matching/
 Disallow: /en/sample-realism/
 Disallow: /en/stem-acceptance-sheet/
 Disallow: /en/stem-naming/
@@ -87,8 +85,6 @@ Disallow: /en/work-30s-ad/
 Disallow: /en/work-cover/
 Disallow: /en/work-deliver-client/
 Disallow: /en/work-game-loop/
-Disallow: /en/work-podcast-intro/
-Disallow: /en/work-remix/
 Disallow: /en/work-sample-flip/
 Disallow: /404.html
 
@@ -140,9 +136,7 @@ Disallow: /en/project-client-revision-system/
 Disallow: /en/project-first-verified-track/
 Disallow: /en/project-midi-arrangement/
 Disallow: /en/project-portfolio-maintenance/
-Disallow: /en/quality-checklists/
 Disallow: /en/reference-film-formats/
-Disallow: /en/reference-matching/
 Disallow: /en/sample-realism/
 Disallow: /en/stem-acceptance-sheet/
 Disallow: /en/stem-naming/
@@ -165,8 +159,6 @@ Disallow: /en/work-30s-ad/
 Disallow: /en/work-cover/
 Disallow: /en/work-deliver-client/
 Disallow: /en/work-game-loop/
-Disallow: /en/work-podcast-intro/
-Disallow: /en/work-remix/
 Disallow: /en/work-sample-flip/
 Disallow: /404.html
 
